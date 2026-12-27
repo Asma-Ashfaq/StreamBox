@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamBox</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header id="banner" hidden>
+    <h1 id="banner-name"></h1>
+    <p id="banner-text"></p>
+    <a id="banner-link" class="btn">View details</a>
+  </header>
+  <input id="search" placeholder="Search movies and series">
+  <p id="message" role="status"></p>
+  <div id="extras">
+    <section id="continue-section" hidden>
+      <h2>Continue watching</h2>
+      <div id="continue" class="row"></div>
+    </section>
+    <section id="mylist-section" hidden>
+      <h2>My List</h2>
+      <div id="mylist" class="row"></div>
+    </section>
+    <section id="recommended" hidden>
+      <h2>Recommended for you</h2>
+      <div id="picks" class="row"></div>
+    </section>
+  </div>
+  <section id="movie-section">
+    <h2>Movies</h2>
+    <div id="movies" class="row"></div>
+  </section>
+  <section id="series-section">
+    <h2>Series</h2>
+    <div id="series" class="row"></div>
+  </section>
+  <div id="genres"></div>
+  <script src="js/nav.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/recommend.js"></script>
+  <script src="js/rows.js"></script>
+</body>
+
+</html>
