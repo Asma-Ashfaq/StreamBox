@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in | StreamBox</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <form id="form" class="card auth">
+    <h1 id="heading">Log in</h1>
+    <input id="name" placeholder="Name" hidden>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password" placeholder="Password" required>
+    <button id="submit">Log in</button>
+    <p id="message" role="alert"></p>
+    <a href="#" id="toggle">New here? Create an account</a>
+  </form>
+  <div id="google" style="display:flex;justify-content:center"></div>
+  <script src="js/login.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async></script>
+  <script src="js/google.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

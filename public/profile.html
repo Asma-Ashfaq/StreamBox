@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile | StreamBox</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <form id="name-form" class="card auth">
+    <h2>Edit profile</h2>
+    <input name="name" placeholder="New name" required>
+    <button>Save name</button>
+  </form>
+  <form id="password-form" class="card auth">
+    <h2>Change password</h2>
+    <input name="current" type="password" placeholder="Current password" required>
+    <input name="next" type="password" placeholder="New password (8+)" minlength="8" required>
+    <button>Change password</button>
+  </form>
+  <p id="message" role="alert" style="text-align:center"></p>
+  <script src="js/nav.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
