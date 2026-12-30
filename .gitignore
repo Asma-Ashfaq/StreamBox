@@ -1,0 +1,7 @@
+.env
+node_modules/
+videos/
+*.mp4
+*.mkv
+*.zip
+
