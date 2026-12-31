@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add content | StreamBox</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <p id="message" role="alert"></p>
+  <form id="title-form" class="card auth">
+    <h2>1. Add movie or series</h2>
+    <input name="name" placeholder="Name" required>
+    <select name="type">
+      <option value="movie">Movie</option>
+      <option value="series">Series</option>
+    </select>
+    <input name="genre" placeholder="Genre">
+    <input name="description" placeholder="Description">
+    <label>Poster <input name="poster" type="file" accept=".jpg,.jpeg,.png,.webp"></label>
+    <button>Save title</button>
+  </form>
+  <form id="video-form" class="card auth">
+    <h2>2. Add its video or episode</h2>
+    <select name="titleId" id="titles" required></select>
+    <input name="name" placeholder="Episode name (optional)">
+    <input name="season" type="number" min="1" placeholder="Season (series only)">
+    <input name="episode" type="number" min="1" placeholder="Episode (series only)">
+    <label>MP4 video <input name="video" id="video" type="file" accept=".mp4" required></label>
+    <button>Upload video</button>
+  </form>
+  <section class="panel">
+    <h2>Manage content</h2>
+    <ul id="content" class="list"></ul>
+  </section>
+  <script src="js/nav.js"></script>
+  <script src="js/add.js"></script>
+</body>
+
+</html>
